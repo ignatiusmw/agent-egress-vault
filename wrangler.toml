@@ -1,0 +1,6 @@
+name = "agent-egress-vault"
+main = "worker/egress-proxy.js"
+compatibility_date = "2026-12-01"
+
+[vars]
+KILL_SWITCH = "false"
